@@ -1,0 +1,236 @@
+.navbar-custom {
+            background: rgba(248, 249, 250, 0.8);
+            border-radius: 50px;
+            padding: 10px 30px;
+            display: inline-flex;
+        }
+
+        /* Hero Section Gradient Background */
+        .hero-section {
+            padding: 100px 0;
+            background: radial-gradient(circle at top left, #fdf4ff, transparent),
+                        radial-gradient(circle at top right, #fff7ed, transparent);
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+
+        .display-1 {
+            font-weight: 500;
+            letter-spacing: -2px;
+            color: #1a1a1a;
+        }
+
+        /* Buttons */
+        .btn-contact {
+            background: linear-gradient(90deg, #c026d3, #ea580c);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 30px;
+        }
+
+        .btn-resume {
+            border: 1px solid #dee2e6;
+            border-radius: 50px;
+            padding: 12px 30px;
+            background: white;
+        }
+
+        .about-img-container {
+        position: relative;
+        max-width: 320px;
+        margin: auto;
+    }
+
+    .rotating-badge {
+        position: absolute;
+        bottom: -20px;
+        right: -20px;
+        width: 100px;
+        height: 100px;
+        background: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        padding: 10px;
+    }
+
+    .badge-icon { width: 100%; height: auto; }
+
+    .card {
+        transition: transform 0.3s ease;
+        border: 1px solid #eee;
+    }
+    
+    .card:hover {
+        transform: translateY(-5px);
+        border-color: #c026d3;
+    }
+
+    .tool-icon {
+        width: 45px;
+        height: 45px;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s ease;
+    }
+
+    .tool-icon:hover {
+        background-color: #f8f9fa;
+        border-color: #dee2e6;
+    }
+
+
+    /* Card Base Styling */
+.service-card {
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    background-color: #fff;
+    cursor: pointer;
+}
+
+/* Hover Effect Trigger */
+.service-card:hover {
+    transform: translateY(-10px); /* Lifts the card up */
+    border-color: #c026d3 !important; /* Changes border to purple */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08); /* Soft shadow */
+}
+
+/* Icon Box Styling */
+.icon-box {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background: #e91e63; /* Default Pink */
+}
+
+/* Read More Animation */
+.read-more .arrow {
+    transition: margin-left 0.3s ease;
+}
+
+.service-card:hover .read-more .arrow {
+    margin-left: 8px; /* Arrow pushes out on hover */
+}
+
+
+/* Project Card Container */
+.project-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden; /* Clips the image to the border radius */
+    cursor: pointer;
+    height: 300px; /* Fixed height for uniformity */
+}
+
+.project-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* Image Zoom on Hover */
+.project-card:hover img {
+    transform: scale(1.1);
+}
+
+/* The White Info Badge */
+.project-badge {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    background: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+/* Icon in the badge */
+.icon-circle {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Hover Effect for the Badge */
+.project-card:hover .project-badge {
+    background-color: #ff3366; /* Changes to pink on hover like the theme */
+}
+
+.project-card:hover .project-badge h6,
+.project-card:hover .project-badge span {
+    color: white !important;
+}
+
+.project-card:hover .icon-circle {
+    background: white;
+    color: #ff3366;
+    border-color: white;
+}
+
+
+/* Contact Styling */
+.custom-input {
+    padding: 15px 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    background-color: #fcfcfc;
+    transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+    background-color: #fff;
+    border-color: #c026d3;
+    box-shadow: 0 0 0 0.25rem rgba(192, 38, 211, 0.1);
+}
+
+.btn-submit {
+    background-color: #1a1a1a;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #333;
+    transform: scale(1.05);
+}
+
+.captcha-box {
+    width: fit-content;
+}
+
+/* Global Card Hover for all sections */
+.card, .project-card, .service-card {
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+}
+
+.card:hover, .project-card:hover, .service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+}
+

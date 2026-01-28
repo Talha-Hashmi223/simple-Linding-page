@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="container mt-4">
+        <div class="d-flex justify-content-between align-items-center">
+            <div class="fw-bold fs-4">eliana<span class="text-primary">.</span></div>
+
+            <nav class="navbar-custom d-none d-md-block">
+                <a href="#" class="nav-link d-inline mx-3 text-dark">Home</a>
+                <a href="#" class="nav-link d-inline mx-3 text-secondary">About me</a>
+                <a href="#" class="nav-link d-inline mx-3 text-secondary">Services</a>
+                <a href="#" class="nav-link d-inline mx-3 text-secondary">My Work</a>
+                <a href="#" class="nav-link d-inline mx-3 text-secondary">Contact me</a>
+            </nav>
+
+            <div class="d-flex align-items-center">
+                <span class="me-3">🌙</span>
+                <button class="btn btn-outline-dark rounded-pill px-4">Contact ↗</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section text-center">
+        <div class="container">
+            <img src="./images/profile-img.png" alt="Profile" class="profile-img">
+
+            <p class="lead mb-2">Hi! I'm Eliana Jade 👋</p>
+
+            <h1 class="display-1 mb-4">frontend web developer <br> based in London.</h1>
+
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <p class="text-muted mb-5">
+                        I am a frontend developer from California, USA with 10 years of experience in multiple companies
+                        like Microsoft, Tesla and Apple.
+                    </p>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-center gap-3">
+                <button class="btn btn-contact">contact me →</button>
+                <button class="btn btn-resume">my resume ↓</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="text-muted small mb-0">Introduction</p>
+                <h2 class="display-5 fw-normal">About me</h2>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-lg-4 mb-5 mb-lg-0 position-relative">
+                    <div class="about-img-container">
+                        <img src="./images/user-image.png" class="img-fluid rounded-4 shadow-sm" alt="About Eliana">
+                        <div class="rotating-badge">
+                            <img src="./images/dev-icon.png" alt="badge" class="badge-icon">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-8 ps-lg-5">
+                    <p class="text-secondary mb-4 lh-lg">
+                        I am an experienced Frontend Developer with over a decade of professional expertise in the
+                        field. Throughout my career, I have had the privilege of collaborating with prestigious
+                        organizations, contributing to their success and growth.
+                    </p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-4">
+                            <div class="card h-100 border-light-subtle rounded-4 p-3 shadow-sm">
+                                <div class="fs-3 mb-2">code</div>
+                                <h6 class="fw-bold">Languages</h6>
+                                <p class="small text-muted mb-0">HTML, CSS, JavaScript, React Js, Next Js</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 border-light-subtle rounded-4 p-3 shadow-sm">
+                                <div class="fs-3 mb-2">graduation-cap</div>
+                                <h6 class="fw-bold">Education</h6>
+                                <p class="small text-muted mb-0">B.Tech in Computer Science</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 border-light-subtle rounded-4 p-3 shadow-sm">
+                                <div class="fs-3 mb-2">briefcase</div>
+                                <h6 class="fw-bold">Projects</h6>
+                                <p class="small text-muted mb-0">Built more than 5 projects</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tools-section">
+                        <p class="small text-muted mb-3">Tools i use</p>
+                        <div class="d-flex gap-3 flex-wrap">
+                            <div class="tool-icon"><img src="./images/1.png" width="25"></div>
+                            <div class="tool-icon"><img src="./images/2.png" width="25"></div>
+                            <div class="tool-icon"><img
+                                    src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg"
+                                    width="25"></div>
+                            <div class="tool-icon"><img src="./images/3.png" width="15"></div>
+                            <div class="tool-icon"><img src="./images/4.png" width="25"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="services" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <p class="text-muted small mb-1">What i offer</p>
+                <h2 class="display-6 fw-normal mb-3">My services</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-7">
+                        <p class="text-muted">I am a frontend developer from California, USA with 10 years of experience
+                            in multiple companies like Microsoft, Tesla and Apple.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="card service-card h-100 p-4 border-light-subtle rounded-4">
+                        <div class="icon-box mb-3 bg-pink">
+                            <i class="bi bi-globe"></i>
+                        </div>
+                        <h5 class="fw-bold fs-6">Web design</h5>
+                        <p class="text-muted small">Web development is the process of building, programming...</p>
+                        <a href="#" class="text-decoration-none text-dark small mt-auto">Read more <span
+                                class="ms-1">→</span></a>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card service-card h-100 p-4 border-light-subtle rounded-4">
+                        <div class="icon-box mb-3 bg-pink">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <h5 class="fw-bold fs-6">Mobile app</h5>
+                        <p class="text-muted small">Web development is the process of building, programming...</p>
+                        <a href="#" class="text-decoration-none text-dark small mt-auto">Read more <span
+                                class="ms-1">→</span></a>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card service-card h-100 p-4 border-light-subtle rounded-4">
+                        <div class="icon-box mb-3 bg-pink">
+                            <i class="bi bi-vector-pen"></i>
+                        </div>
+                        <h5 class="fw-bold fs-6">UI/ UX design</h5>
+                        <p class="text-muted small">Web development is the process of building, programming...</p>
+                        <a href="#" class="text-decoration-none text-dark small mt-auto">Read more <span
+                                class="ms-1">→</span></a>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card service-card h-100 p-4 border-light-subtle rounded-4">
+                        <div class="icon-box mb-3 bg-pink">
+                            <i class="bi bi-palette"></i>
+                        </div>
+                        <h5 class="fw-bold fs-6">Graphics design</h5>
+                        <p class="text-muted small">Web development is the process of building, programming...</p>
+                        <a href="#" class="text-decoration-none text-dark small mt-auto">Read more <span
+                                class="ms-1">→</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="work" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <p class="text-muted small mb-1">My portfolio</p>
+                <h2 class="display-5 fw-normal mb-3">My latest work</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-7">
+                        <p class="text-muted">Welcome to my web development portfolio! Explore a collection of projects
+                            showcasing my expertise in front-end development.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                <div class="col">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=500"
+                            alt="Project 1">
+                        <div class="project-badge">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Frontend project</h6>
+                                <span class="text-muted small">Web Design</span>
+                            </div>
+                            <div class="icon-circle">↗</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=500"
+                            alt="Project 2">
+                        <div class="project-badge">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Geo based app</h6>
+                                <span class="text-muted small">mobile app</span>
+                            </div>
+                            <div class="icon-circle">↗</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=500"
+                            alt="Project 3">
+                        <div class="project-badge">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Photography site</h6>
+                                <span class="text-muted small">Web Design</span>
+                            </div>
+                            <div class="icon-circle">↗</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=500"
+                            alt="Project 4">
+                        <div class="project-badge">
+                            <div>
+                                <h6 class="mb-0 fw-bold">UI/UX designing</h6>
+                                <span class="text-muted small">UI/UX Design</span>
+                            </div>
+                            <div class="icon-circle">↗</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-dark rounded-pill px-5 py-2">Show more →</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <p class="text-muted small mb-1">Connect with me</p>
+                <h2 class="display-5 fw-normal mb-3">Get in touch</h2>
+                <div class="row justify-content-center">
+                    <div class="col-md-7">
+                        <p class="text-muted">I'd love to hear from you! If you have any questions, comments or
+                            feedback, please use the form below.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form id="contactForm">
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control custom-input" placeholder="Enter your name"
+                                    required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control custom-input" placeholder="Enter your email"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <textarea class="form-control custom-input" rows="6" placeholder="Enter your message"
+                                required></textarea>
+                        </div>
+
+                        <div class="d-flex justify-content-center mb-4">
+                            <div class="captcha-box border rounded p-2 d-flex align-items-center bg-light">
+                                <input type="checkbox" class="ms-2 me-3" id="humanCheck">
+                                <label for="humanCheck" class="small text-muted mb-0 me-5">I am human</label>
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/a/ad/RecaptchaLogo.svg"
+                                    width="30" alt="captcha">
+                            </div>
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-dark rounded-pill px-5 py-2 btn-submit">
+                                Submit now <span class="ms-2">→</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
+<script>
+    window.addEventListener('scroll', () => {
+        const cards = document.querySelectorAll('.card');
+        cards.forEach(card => {
+            const cardTop = card.getBoundingClientRect().top;
+            if (cardTop < window.innerHeight - 50) {
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+            }
+        });
+    });
+
+    // Initial state for JS animation
+    document.querySelectorAll('.card').forEach(c => {
+        c.style.opacity = '0';
+        c.style.transform = 'translateY(20px)';
+        c.style.transition = 'all 0.6s ease-out';
+    });
+    // Adding a click effect for better UX
+    document.querySelectorAll('.service-card').forEach(card => {
+        card.addEventListener('click', function () {
+            // Example: Add a momentary active class for a "press" look
+            this.style.transform = 'translateY(-5px) scale(0.98)';
+            setTimeout(() => {
+                this.style.transform = 'translateY(-10px) scale(1)';
+            }, 100);
+
+            console.log("Navigating to service details...");
+        });
+    });
+    // Handle Form Submission
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        const btn = this.querySelector('button');
+        const originalText = btn.innerHTML;
+
+        // UI Feedback
+        btn.innerHTML = 'Sending...';
+        btn.disabled = true;
+
+        setTimeout(() => {
+            alert('Thank you! Your message has been sent.');
+            btn.innerHTML = originalText;
+            btn.disabled = false;
+            this.reset();
+        }, 1500);
+    });
+
+    // Navbar Scroll Effect
+    window.addEventListener('scroll', () => {
+        const header = document.querySelector('header');
+        if (window.scrollY > 50) {
+            header.classList.add('py-2', 'shadow-sm', 'bg-white', 'fixed-top');
+        } else {
+            header.classList.remove('py-2', 'shadow-sm', 'bg-white', 'fixed-top');
+        }
+    });
+
+
+
+
+
+
+</script>
